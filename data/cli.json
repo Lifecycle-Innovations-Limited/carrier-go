@@ -1500,7 +1500,7 @@
   {
     "invocation": "carrier intelligence coverage",
     "domain": "intelligence",
-    "summary": "Networks subscribers actually attach to, against your steering lists.",
+    "summary": "Sampled last-known locations; country and network only where OCS reports them.",
     "write": false,
     "transport": "mcp",
     "tool": "audit_network_coverage",
@@ -1514,7 +1514,7 @@
       },
       {
         "flags": "--limit <n>",
-        "description": "Subscribers to sample (default 50)",
+        "description": "Subscribers to sample, integer from 1 to 200 (default 50)",
         "required": false
       }
     ]
