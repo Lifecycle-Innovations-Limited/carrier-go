@@ -1,58 +1,71 @@
 {
+  "model_profile": "adaptive",
+  "commit_docs": true,
+  "parallelization": true,
+  "search_gitignored": false,
+  "brave_search": false,
+  "firecrawl": false,
+  "exa_search": false,
+  "tavily_search": false,
+  "ref_search": false,
+  "perplexity": false,
+  "jina": false,
+  "serply_search": false,
+  "git": {
+    "branching_strategy": "none",
+    "create_tag": true,
+    "repo_tagging": "single",
+    "phase_branch_template": "gsd/phase-{phase}-{slug}",
+    "milestone_branch_template": "gsd/{milestone}-{slug}",
+    "quick_branch_template": null
+  },
   "workflow": {
-    "granularity": "coarse",
-    "execution": "parallel",
-    "commit_docs": true,
-    "research_before_plan": true,
-    "verify_plans": true,
-    "yolo": true,
-    "text_mode": false,
     "research": true,
     "plan_check": true,
     "verifier": true,
-    "pattern_mapper": true,
     "nyquist_validation": true,
     "auto_advance": true,
+    "node_repair": true,
+    "node_repair_budget": 2,
     "ui_phase": true,
     "ui_safety_gate": true,
     "ai_integration_phase": true,
-    "tdd_mode": true,
-    "code_review": true,
-    "code_review_depth": "deep",
-    "ui_review": true,
+    "api_coverage_gate": true,
+    "human_verify_mode": "end-of-phase",
+    "context_guard_mode": "warn",
+    "text_mode": false,
+    "compact_content": false,
+    "agent_hint_routing": true,
     "research_before_questions": false,
     "discuss_mode": "discuss",
     "skip_discuss": false,
-    "use_worktrees": true
+    "code_review": true,
+    "code_review_depth": "standard",
+    "code_review_command": null,
+    "pattern_mapper": true,
+    "plan_bounce": false,
+    "plan_bounce_script": null,
+    "plan_bounce_passes": 2,
+    "auto_prune_state": false,
+    "post_planning_gaps": true,
+    "security_enforcement": true,
+    "security_asvs_level": 1,
+    "security_block_on": "high"
   },
-  "model_profile": "balanced",
-  "commit_docs": true,
-  "mode": "yolo",
-  "granularity": "coarse",
-  "parallelization": true,
-  "git": {
-    "branching_strategy": "phase",
-    "quick_branch_template": null
-  },
-  "intel": {
-    "enabled": false
-  },
-  "graphify": {
-    "enabled": false
+  "ship": {
+    "pr_body_sections": []
   },
   "hooks": {
     "context_warnings": true
   },
+  "project_code": null,
+  "phase_naming": "sequential",
   "agent_skills": {},
-  "gsd_core": {
-    "package": "@opengsd/gsd-core",
-    "version": "1.24.0",
-    "commit": "9302bb79b05978f2f061cbaf0cfe4e9929dac960"
+  "claude_md_path": "./.claude/CLAUDE.md",
+  "plan_review": {
+    "source_grounding": true,
+    "source_grounding_authority": "grep"
   },
-  "project": {
-    "name": "carrier-go",
-    "repo": "Lifecycle-Innovations-Limited/carrier-go",
-    "type": "brownfield",
-    "entity": "Lifecycle Innovations Limited"
-  }
+  "mode": "yolo",
+  "granularity": "standard"
 }
