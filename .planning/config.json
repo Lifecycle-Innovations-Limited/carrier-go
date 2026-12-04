@@ -1,0 +1,58 @@
+{
+  "workflow": {
+    "granularity": "coarse",
+    "execution": "parallel",
+    "commit_docs": true,
+    "research_before_plan": true,
+    "verify_plans": true,
+    "yolo": true,
+    "text_mode": false,
+    "research": true,
+    "plan_check": true,
+    "verifier": true,
+    "pattern_mapper": true,
+    "nyquist_validation": true,
+    "auto_advance": true,
+    "ui_phase": true,
+    "ui_safety_gate": true,
+    "ai_integration_phase": true,
+    "tdd_mode": true,
+    "code_review": true,
+    "code_review_depth": "deep",
+    "ui_review": true,
+    "research_before_questions": false,
+    "discuss_mode": "discuss",
+    "skip_discuss": false,
+    "use_worktrees": true
+  },
+  "model_profile": "balanced",
+  "commit_docs": true,
+  "mode": "yolo",
+  "granularity": "coarse",
+  "parallelization": true,
+  "git": {
+    "branching_strategy": "phase",
+    "quick_branch_template": null
+  },
+  "intel": {
+    "enabled": false
+  },
+  "graphify": {
+    "enabled": false
+  },
+  "hooks": {
+    "context_warnings": true
+  },
+  "agent_skills": {},
+  "gsd_core": {
+    "package": "@opengsd/gsd-core",
+    "version": "1.24.0",
+    "commit": "9302bb79b05978f2f061cbaf0cfe4e9929dac960"
+  },
+  "project": {
+    "name": "carrier-go",
+    "repo": "Lifecycle-Innovations-Limited/carrier-go",
+    "type": "brownfield",
+    "entity": "Lifecycle Innovations Limited"
+  }
+}
