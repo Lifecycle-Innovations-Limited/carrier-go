@@ -1,31 +1,80 @@
 ---
-gsd_state_version: "1.0"
-milestone: v1.2
-milestone_name: Growth + Operator Acquisition
-status: executing
-current_phase: 1
-current_phase_name: Go SDK releases
-last_updated: "2026-12-04T10:00:00.000Z"
+gsd_state_version: '1.0'
+status: planning
 progress:
-  total_phases: 1
+  total_phases: 4
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
   percent: 0
 ---
 
-# Carrier Go SDK — Project State
+# Project State
 
-> Progress truth for this repo's GSD project (seeded 2026-12-04 under Sam's norm: one GSD project per repo). Linear stays ticket truth; merged PRs are delivery proof.
+## Project Reference
 
-## Current Milestone
+See: .planning/PROJECT.md (updated 2026-12-04)
 
-**v1.2 — Growth + Operator Acquisition** (executing)
+**Core value:** Go services and agents can integrate with Carrier through API, MCP, and CLI surfaces that stay in parity and never implicitly debit a wallet.
+**Current focus:** Phase 1: Contract and Compatibility Baseline
 
-SDK releases track the Carrier platform under v1.2. Last delivery fact recorded by the Carrier coordinator: carrier-go PR #40 merged, tag v0.1.46 (carrier.llc .planning/STATE.md, 2026-12-02).
+## Current Position
 
-## Seed stand (source)
+Phase: 1 of 4 (Contract and Compatibility Baseline)
+Plan: Not started
+Status: Ready to plan
+Last activity: 2026-12-04 — Initial roadmap and state created
 
-Carrier coordinator stand as recorded in carrier.llc .planning/STATE.md (2026-12-02): carrier-go #40 merged, tag v0.1.46. Current Carrier milestone v1.2. No repo-specific GSD plans exist yet, so no countable plan progress is claimed.
+Progress: ░░░░░░░░░░ 0%
 
-No countable GSD plans exist in this repo yet: the current phase is in progress without defined plans, so progress is reported as running/unmeasured rather than as a percentage. The responsible coordinator confirms or corrects this seed stand.
+## Performance Metrics
+
+**Velocity:**
+- Total plans completed: 0
+- Average duration: N/A
+- Total execution time: 0 hours
+
+**By Phase:**
+
+| Phase | Plans | Total | Avg/Plan |
+|-------|-------|-------|----------|
+| - | - | - | - |
+
+**Recent Trend:**
+- Last 5 plans: None
+- Trend: Not established
+
+*Updated after each plan completion*
+
+## Accumulated Context
+
+### Decisions
+
+Decisions are logged in PROJECT.md Key Decisions table.
+Recent decisions affecting current work:
+
+- Milestone order: contract baseline, surface parity, safety and failure semantics, then release gates.
+- Preserve the public SDK compatibility constraints and explicit no-debit invariant from PROJECT.md.
+
+### Pending Todos
+
+None yet.
+
+### Blockers/Concerns
+
+- Phase 1: Authoritative Carrier OpenAPI source and revision remain to be confirmed.
+- Phase 2: Hosted MCP protocol version and parity boundary remain to be confirmed.
+- Phase 3: Carrier financial and mutation idempotency behavior need authoritative confirmation.
+- Phase 4: Consumer Go-version needs and current tagged-release policy need confirmation.
+
+## Deferred Items
+
+| Category | Item | Status | Deferred At | Milestone |
+|----------|------|--------|-------------|-----------|
+| *(none)* | | | | |
+
+## Session Continuity
+
+Last session: 2026-12-04
+Stopped at: Initial roadmap, state, and requirement traceability created.
+Resume file: None

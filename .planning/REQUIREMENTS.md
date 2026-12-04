@@ -51,28 +51,28 @@ Deferred until the core contract, parity, safety, and release checks are establi
 
 ## Traceability
 
-Which phases cover which requirements. Filled during roadmap creation.
+Each v1 requirement maps to exactly one roadmap phase.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SPEC-01 | Pending | Pending |
-| SPEC-02 | Pending | Pending |
-| PAR-01 | Pending | Pending |
-| PAR-02 | Pending | Pending |
-| PAR-03 | Pending | Pending |
-| PAR-04 | Pending | Pending |
-| SAFE-01 | Pending | Pending |
-| SAFE-02 | Pending | Pending |
-| SAFE-03 | Pending | Pending |
-| REL-01 | Pending | Pending |
-| REL-02 | Pending | Pending |
-| REL-03 | Pending | Pending |
+| SPEC-01 | Phase 1 | Pending |
+| SPEC-02 | Phase 1 | Pending |
+| PAR-01 | Phase 2 | Pending |
+| PAR-02 | Phase 2 | Pending |
+| PAR-03 | Phase 2 | Pending |
+| PAR-04 | Phase 2 | Pending |
+| SAFE-01 | Phase 3 | Pending |
+| SAFE-02 | Phase 3 | Pending |
+| SAFE-03 | Phase 3 | Pending |
+| REL-01 | Phase 4 | Pending |
+| REL-02 | Phase 4 | Pending |
+| REL-03 | Phase 4 | Pending |
 
 **Coverage:**
 - v1 requirements: 12 total
-- Mapped to phases: 0
-- Unmapped: 12 ⚠️
+- Mapped to phases: 12
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-12-04*  
-*Last updated: 2026-12-04 after initial definition*
+*Last updated: 2026-12-04 after roadmap creation*
