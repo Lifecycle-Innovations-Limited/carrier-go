@@ -11,7 +11,6 @@ progress:
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
-  percent: 0
 ---
 
 # Carrier Go SDK — Project State
@@ -28,4 +27,4 @@ SDK releases track the Carrier platform under v1.2. Last delivery fact recorded 
 
 Carrier coordinator stand as recorded in carrier.llc .planning/STATE.md (2026-12-02): carrier-go #40 merged, tag v0.1.46. Current Carrier milestone v1.2. No repo-specific GSD plans exist yet, so no countable plan progress is claimed.
 
-No countable GSD plans exist in this repo yet: the current phase is in progress without defined plans, so progress is reported as running/unmeasured rather than as a percentage. The responsible coordinator confirms or corrects this seed stand.
+No countable GSD plans exist in this repo yet: the current phase is in progress without defined plans, so progress is reported as running/unmeasured rather than as a percentage. The next planning step is to define Phase 1 requirements and plans.

@@ -8,6 +8,10 @@ Go client for the Carrier API, the hosted MCP server and the carrier CLI. Publis
 
 SDK releases track the Carrier platform under v1.2. Last delivery fact recorded by the Carrier coordinator: carrier-go PR #40 merged, tag v0.1.46 (carrier.llc .planning/STATE.md, 2026-12-02).
 
+## Requirements
+
+See [REQUIREMENTS.md](REQUIREMENTS.md). Phase 1 requirements will be recorded when the release work is planned.
+
 ## Entity
 
 Lifecycle Innovations Limited.
