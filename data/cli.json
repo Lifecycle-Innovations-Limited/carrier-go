@@ -1338,7 +1338,7 @@
   {
     "invocation": "carrier sms send",
     "domain": "sms",
-    "summary": "Send an MT SMS to one subscriber.",
+    "summary": "Send an MT SMS to the tenant-bound subscriber of --iccid. Never sent to --msisdn.",
     "write": true,
     "transport": "mcp",
     "tool": "send_sms",
@@ -1352,8 +1352,8 @@
       },
       {
         "flags": "--msisdn <msisdn>",
-        "description": "Target MSISDN in E.164 format",
-        "required": true
+        "description": "DEPRECATED, optional. Ignored: the SMS goes to the --iccid subscriber, and this number is not verified against it",
+        "required": false
       },
       {
         "flags": "--message <text>",
