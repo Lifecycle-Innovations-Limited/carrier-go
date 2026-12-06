@@ -1,5 +1,9 @@
 # Roadmap: carrier-go
 
+## Active Milestone: v1.2 — Growth + Operator Acquisition
+
+**Milestone progress:** 0/4 phases completed = 0%. Phase 1 is executing with 2 drafted plans (`01-01`, `01-02`; 0/2 completed = 0%); Phases 2–4 are not started.
+
 ## Overview
 
 Establish a pinned Carrier API contract and compatibility baseline, align REST, MCP, and CLI behavior, make financial and failure semantics verifiable, then certify predictable tagged releases for Go consumers.
