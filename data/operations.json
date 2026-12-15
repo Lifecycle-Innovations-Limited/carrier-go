@@ -3263,6 +3263,98 @@
     "headerParams": []
   },
   {
+    "id": "get_storefront_order_auto_topup",
+    "method": "GET",
+    "path": "/api/orders/{orderId}/auto-topup",
+    "tag": "Storefront",
+    "summary": "The buyer's automatic top-up status and the shop's current offer",
+    "security": "storefront",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
+    "id": "set_storefront_order_auto_topup",
+    "method": "POST",
+    "path": "/api/orders/{orderId}/auto-topup",
+    "tag": "Storefront",
+    "summary": "Turn the buyer's automatic top-up on or off",
+    "security": "storefront",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
+    "id": "start_storefront_order_auto_topup_setup",
+    "method": "POST",
+    "path": "/api/orders/{orderId}/auto-topup/setup",
+    "tag": "Storefront",
+    "summary": "Start saving a payment method for automatic top-up",
+    "security": "storefront",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
+    "id": "confirm_storefront_order_auto_topup_setup",
+    "method": "POST",
+    "path": "/api/orders/{orderId}/auto-topup/confirm",
+    "tag": "Storefront",
+    "summary": "Verify a completed setup Checkout Session and save its payment method",
+    "security": "storefront",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
     "id": "get_storefront_order_top_up_options",
     "method": "GET",
     "path": "/api/orders/{orderId}/top-up-options",
@@ -3741,6 +3833,42 @@
       },
       {
         "name": "hostname",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "get_storefront_auto_topup",
+    "method": "GET",
+    "path": "/v1/storefronts/{id}/auto-topup",
+    "tag": "Storefront",
+    "summary": "The shop's automatic top-up settings. Off, with no plan, until the shop sets them.",
+    "security": "bearer",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "set_storefront_auto_topup",
+    "method": "PUT",
+    "path": "/v1/storefronts/{id}/auto-topup",
+    "tag": "Storefront",
+    "summary": "Set the shop's automatic top-up. The threshold is 80 or 95, and the plan must be one of the shop's own active one-time plans.",
+    "security": "bearer",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "id",
         "required": true
       }
     ],
