@@ -3748,6 +3748,42 @@
     "headerParams": []
   },
   {
+    "id": "get_storefront_auto_topup",
+    "method": "GET",
+    "path": "/v1/storefronts/{id}/auto-topup",
+    "tag": "Storefront",
+    "summary": "The shop's automatic top-up settings. Off, with no plan, until the shop sets them.",
+    "security": "bearer",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "set_storefront_auto_topup",
+    "method": "PUT",
+    "path": "/v1/storefronts/{id}/auto-topup",
+    "tag": "Storefront",
+    "summary": "Set the shop's automatic top-up. The threshold is 80 or 95, and the plan must be one of the shop's own active one-time plans.",
+    "security": "bearer",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
     "id": "verify_storefront",
     "method": "GET",
     "path": "/v1/storefronts/{id}/readiness",
