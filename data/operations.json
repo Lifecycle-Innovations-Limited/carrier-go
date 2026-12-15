@@ -3263,6 +3263,98 @@
     "headerParams": []
   },
   {
+    "id": "get_storefront_order_auto_topup",
+    "method": "GET",
+    "path": "/api/orders/{orderId}/auto-topup",
+    "tag": "Storefront",
+    "summary": "The buyer's automatic top-up status and the shop's current offer",
+    "security": "storefront",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
+    "id": "set_storefront_order_auto_topup",
+    "method": "POST",
+    "path": "/api/orders/{orderId}/auto-topup",
+    "tag": "Storefront",
+    "summary": "Turn the buyer's automatic top-up on or off",
+    "security": "storefront",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
+    "id": "start_storefront_order_auto_topup_setup",
+    "method": "POST",
+    "path": "/api/orders/{orderId}/auto-topup/setup",
+    "tag": "Storefront",
+    "summary": "Start saving a payment method for automatic top-up",
+    "security": "storefront",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
+    "id": "confirm_storefront_order_auto_topup_setup",
+    "method": "POST",
+    "path": "/api/orders/{orderId}/auto-topup/confirm",
+    "tag": "Storefront",
+    "summary": "Verify a completed setup Checkout Session and save its payment method",
+    "security": "storefront",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "orderId",
+        "required": true
+      }
+    ],
+    "queryParams": [
+      {
+        "name": "storefront",
+        "required": false
+      }
+    ],
+    "headerParams": []
+  },
+  {
     "id": "get_storefront_order_top_up_options",
     "method": "GET",
     "path": "/api/orders/{orderId}/top-up-options",
