@@ -3700,6 +3700,24 @@
     "headerParams": []
   },
   {
+    "id": "issue_storefront_builder_preview_capability",
+    "method": "POST",
+    "path": "/v1/storefronts/{id}/builder-preview-capability",
+    "tag": "Storefront",
+    "summary": "Issue a one-use, five-minute capability to open the private preview of a builder draft on its own shop origin. Not a session or API token.",
+    "security": "bearer",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
     "id": "publish_storefront",
     "method": "POST",
     "path": "/v1/storefronts/{id}/publish",
