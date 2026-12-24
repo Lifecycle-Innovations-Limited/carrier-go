@@ -2518,6 +2518,60 @@
     "headerParams": []
   },
   {
+    "id": "get_storefront_creator_feed",
+    "method": "GET",
+    "path": "/v1/storefronts/{id}/creator-feed",
+    "tag": "Storefront",
+    "summary": "The shop's creator updates settings: announcements, social links and their switches. Off until the shop turns it on.",
+    "security": "bearer",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "set_storefront_creator_feed",
+    "method": "PUT",
+    "path": "/v1/storefronts/{id}/creator-feed",
+    "tag": "Storefront",
+    "summary": "Replace the shop's creator updates settings. Text is stored as plain text and every link is validated.",
+    "security": "bearer",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "get_hosted_storefront_creator_feed",
+    "method": "GET",
+    "path": "/api/hosted/{slug}/creator-feed",
+    "tag": "Storefront",
+    "summary": "What a published shop shows buyers in its creator updates block. Empty and disabled until the shop turns it on.",
+    "security": "public",
+    "body": false,
+    "bodyRequired": false,
+    "pathParams": [
+      {
+        "name": "slug",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
     "id": "create_benefit_campaign",
     "method": "POST",
     "path": "/v1/connectivity/benefit-campaigns",
