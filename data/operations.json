@@ -3791,6 +3791,10 @@
       {
         "name": "Idempotency-Key",
         "required": true
+      },
+      {
+        "name": "X-Storefront-Review-Digest",
+        "required": false
       }
     ]
   },
@@ -3800,6 +3804,24 @@
     "path": "/v1/storefronts/{id}/publish-plan",
     "tag": "Storefront",
     "summary": "Preview a publish. Reads the shop and returns readiness. Does not write the catalogue or call a probe.",
+    "security": "bearer",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "read_back_storefront_publish",
+    "method": "POST",
+    "path": "/v1/storefronts/{id}/publish-readback",
+    "tag": "Storefront",
+    "summary": "Check, signed out, that the shop's Carrier subdomain serves this shop at the revision a publish returned. Writes nothing (CAR-606).",
     "security": "bearer",
     "body": true,
     "bodyRequired": true,
