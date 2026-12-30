@@ -3912,6 +3912,65 @@
     "headerParams": []
   },
   {
+    "id": "mint_storefront_customdomain_token",
+    "method": "POST",
+    "path": "/v1/storefronts/{id}/domains/customdomain/token",
+    "tag": "Storefront",
+    "summary": "Mint a short-lived CustomDomain widget token. On unless STOREFRONT_DOMAINS_ENABLED is false or 0. Does not attach the hostname.",
+    "security": "bearer",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "search_storefront_registrar_domain",
+    "method": "POST",
+    "path": "/v1/storefronts/{id}/domains/registrar/search",
+    "tag": "Storefront",
+    "summary": "Quote a domain at wholesale plus 20%. Writes nothing. Refused when no registrar is connected. On unless STOREFRONT_DOMAINS_ENABLED is false or 0.",
+    "security": "bearer",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": []
+  },
+  {
+    "id": "purchase_storefront_registrar_domain",
+    "method": "POST",
+    "path": "/v1/storefronts/{id}/domains/registrar/purchase",
+    "tag": "Storefront",
+    "summary": "Record a sandbox domain order at the retail price the caller was quoted. Refused when the price moved, when no registrar is connected, and on a live registrar until the operator is charged. On unless STOREFRONT_DOMAINS_ENABLED is false or 0.",
+    "security": "bearer",
+    "body": true,
+    "bodyRequired": true,
+    "pathParams": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ],
+    "queryParams": [],
+    "headerParams": [
+      {
+        "name": "Idempotency-Key",
+        "required": true
+      }
+    ]
+  },
+  {
     "id": "plan_storefront_dns",
     "method": "POST",
     "path": "/v1/storefronts/{id}/domains/{hostname}/dns-plan",
